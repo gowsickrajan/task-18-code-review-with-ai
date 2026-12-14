@@ -1,0 +1,4 @@
+# No third-party Python packages are required to read or maintain
+# these Task 18 Markdown code review documents.
+# Python standard library (urllib.request, json) was used to verify
+# the public GitHub PR URLs and inspect their diffs.
